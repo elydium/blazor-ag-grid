@@ -45,7 +45,6 @@ namespace Example3.Pages
                 SuppressRowDeselection = true,
                 RowModelType = RowModelType.Infinite,
                 RowSelection = RowSelection.Multiple,
-                SuppressCellSelection = true,
                 EnableBrowserTooltips = true,
                 //DefaultColDef = new ColumnDefinition
                 //{
@@ -130,7 +129,6 @@ namespace Example3.Pages
                 SuppressRowDeselection = true,
                 RowModelType = RowModelType.Infinite,
                 RowSelection = RowSelection.Multiple,
-                SuppressCellSelection = true,
                 EnableBrowserTooltips = true
             };
             photoEv = new GridEvents
